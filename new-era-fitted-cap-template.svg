@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 6-PANEL FITTED CAP (59FIFTY-STYLE) - ILLUSTRATOR PRODUCTION TEMPLATE
+     Open directly in Adobe Illustrator. Artboard = 17 x 11 in (tabloid).
+     Views drawn at 1:2 scale; all dimensions noted are ACTUAL size.
+     Magenta dashed boxes = maximum artwork placement zones.
+     Place final artwork inside the group/layer named ARTWORK. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1224" height="792" viewBox="0 0 1224 792" font-family="Helvetica, Arial, sans-serif">
+
+  <!-- ======================= SHEET ======================= -->
+  <g id="SHEET">
+    <rect x="0" y="0" width="1224" height="792" fill="#ffffff"/>
+    <rect x="10" y="10" width="1204" height="772" fill="none" stroke="#222222" stroke-width="1.5"/>
+    <line x1="10" y1="86" x2="1214" y2="86" stroke="#222222" stroke-width="1"/>
+  </g>
+
+  <!-- ======================= TITLE BLOCK ======================= -->
+  <g id="TITLE-BLOCK" fill="#222222">
+    <text x="28" y="46" font-size="21" font-weight="bold" letter-spacing="0.5">6-PANEL FITTED CAP &#8212; PRODUCTION TEMPLATE (59FIFTY-STYLE)</text>
+    <text x="28" y="70" font-size="10" fill="#555555">Views at 1:2 scale &#183; all dimensions are actual size, inches (cm) &#183; tolerance &#177;1/8 in (0.3 cm) unless noted</text>
+    <g font-size="10">
+      <text x="810" y="36">STYLE #: ____________________</text>
+      <text x="810" y="54">COLORWAY: __________________</text>
+      <text x="810" y="72">SEASON: ____________________</text>
+      <text x="1010" y="36">DATE: ______________</text>
+      <text x="1010" y="54">BRAND: _____________</text>
+      <text x="1010" y="72">SAMPLE SIZE: 7 3/8</text>
+    </g>
+  </g>
+
+  <!-- ======================= FRONT VIEW ======================= -->
+  <g id="FRONT-VIEW" stroke="#333333" fill="none" stroke-width="1.5">
+    <!-- crown -->
+    <path d="M 85,360 C 89,270 140,225 215,225 C 290,225 341,270 345,360 Q 215,374 85,360 Z" fill="#f7f7f7"/>
+    <!-- panel seams -->
+    <path d="M 215,225 C 215,270 215,330 215,368" stroke-width="1"/>
+    <path d="M 215,225 C 163,237 133,290 121,358" stroke-width="1"/>
+    <path d="M 215,225 C 267,237 297,290 309,358" stroke-width="1"/>
+    <!-- visor (flat, squared) -->
+    <path d="M 80,362 Q 215,376 350,362 L 362,376 Q 215,414 68,376 Z" fill="#eeeeee"/>
+    <!-- button -->
+    <circle cx="215" cy="221" r="6" fill="#f7f7f7"/>
+    <!-- embroidered eyelets -->
+    <g stroke-width="1">
+      <circle cx="162" cy="256" r="5"/><circle cx="162" cy="256" r="2"/>
+      <circle cx="268" cy="256" r="5"/><circle cx="268" cy="256" r="2"/>
+    </g>
+    <!-- dimensions -->
+    <g stroke="#0066cc" stroke-width="0.75">
+      <line x1="62" y1="225" x2="62" y2="360"/>
+      <line x1="56" y1="225" x2="80" y2="225"/>
+      <line x1="56" y1="360" x2="72" y2="360"/>
+    </g>
+    <text x="30" y="214" font-size="9" fill="#0066cc" stroke="none">crown height 3 3/4 in (9.5)</text>
+    <g stroke="#0066cc" stroke-width="0.75">
+      <line x1="68" y1="424" x2="362" y2="424"/>
+      <line x1="68" y1="418" x2="68" y2="430"/>
+      <line x1="362" y1="418" x2="362" y2="430"/>
+    </g>
+    <text x="215" y="438" text-anchor="middle" font-size="9" fill="#0066cc" stroke="none">visor width &#8776; 8 in (20.3)</text>
+    <text x="215" y="462" text-anchor="middle" font-size="12" font-weight="bold" fill="#222222" stroke="none">FRONT VIEW</text>
+  </g>
+
+  <!-- ======================= SIDE VIEW (WEARER'S LEFT) ======================= -->
+  <g id="SIDE-VIEW-LEFT" stroke="#333333" fill="none" stroke-width="1.5">
+    <!-- crown profile -->
+    <path d="M 745,360 C 752,272 706,226 628,225 C 552,226 524,268 519,353 Q 632,370 745,360 Z" fill="#f7f7f7"/>
+    <!-- seams -->
+    <path d="M 628,225 C 585,236 558,286 551,352" stroke-width="1"/>
+    <path d="M 628,225 C 641,262 655,312 660,359" stroke-width="1"/>
+    <path d="M 628,225 C 690,240 712,292 717,357" stroke-width="1"/>
+    <!-- flat visor, side profile -->
+    <path d="M 521,350 L 428,345 Q 418,350 428,354 L 521,358 Z" fill="#eeeeee"/>
+    <!-- button -->
+    <circle cx="630" cy="221" r="5" fill="#f7f7f7"/>
+    <!-- eyelets -->
+    <g stroke-width="1">
+      <circle cx="588" cy="266" r="5"/><circle cx="588" cy="266" r="2"/>
+      <circle cx="688" cy="268" r="5"/><circle cx="688" cy="268" r="2"/>
+    </g>
+    <!-- internal sweatband indicator -->
+    <path d="M 527,338 Q 632,352 738,342" stroke="#999999" stroke-width="0.75" stroke-dasharray="4 3"/>
+    <text x="748" y="336" font-size="8.5" fill="#777777" stroke="none">internal sweatband</text>
+    <text x="748" y="347" font-size="8.5" fill="#777777" stroke="none">1 3/8 in (3.5)</text>
+    <!-- visor length dimension -->
+    <g stroke="#0066cc" stroke-width="0.75">
+      <line x1="421" y1="380" x2="520" y2="380"/>
+      <line x1="421" y1="374" x2="421" y2="386"/>
+      <line x1="520" y1="374" x2="520" y2="386"/>
+    </g>
+    <text x="470" y="394" text-anchor="middle" font-size="9" fill="#0066cc" stroke="none">visor length 2 3/4 in (7.0)</text>
+    <text x="612" y="462" text-anchor="middle" font-size="12" font-weight="bold" fill="#222222" stroke="none">LEFT SIDE VIEW (WEARER'S LEFT)</text>
+  </g>
+
+  <!-- ======================= BACK VIEW ======================= -->
+  <g id="BACK-VIEW" stroke="#333333" fill="none" stroke-width="1.5">
+    <!-- visor sliver behind crown -->
+    <path d="M 872,366 Q 1005,382 1138,366" stroke-width="1"/>
+    <!-- crown -->
+    <path d="M 875,360 C 879,270 930,225 1005,225 C 1080,225 1131,270 1135,360 Q 1005,374 875,360 Z" fill="#f7f7f7"/>
+    <!-- seams -->
+    <path d="M 1005,225 C 1005,270 1005,330 1005,368" stroke-width="1"/>
+    <path d="M 1005,225 C 953,237 923,290 911,358" stroke-width="1"/>
+    <path d="M 1005,225 C 1057,237 1087,290 1099,358" stroke-width="1"/>
+    <!-- button -->
+    <circle cx="1005" cy="221" r="6" fill="#f7f7f7"/>
+    <!-- eyelets -->
+    <g stroke-width="1">
+      <circle cx="952" cy="256" r="5"/><circle cx="952" cy="256" r="2"/>
+      <circle cx="1058" cy="256" r="5"/><circle cx="1058" cy="256" r="2"/>
+    </g>
+    <text x="1005" y="404" text-anchor="middle" font-size="9" fill="#777777" stroke="none">FITTED CROWN &#8212; NO CLOSURE / NO OPENING</text>
+    <text x="1005" y="462" text-anchor="middle" font-size="12" font-weight="bold" fill="#222222" stroke="none">BACK VIEW</text>
+  </g>
+
+  <!-- ======================= TOP VIEW ======================= -->
+  <g id="TOP-VIEW" stroke="#333333" fill="none" stroke-width="1.5">
+    <!-- visor (front = bottom of view) -->
+    <path d="M 86,640 L 86,688 Q 86,716 150,717 Q 214,716 214,688 L 214,640" fill="#eeeeee"/>
+    <!-- crown top -->
+    <ellipse cx="150" cy="600" rx="92" ry="78" fill="#f7f7f7"/>
+    <!-- 6 panel seams -->
+    <g stroke-width="1">
+      <line x1="150" y1="600" x2="150" y2="678"/>
+      <line x1="150" y1="600" x2="70" y2="639"/>
+      <line x1="150" y1="600" x2="70" y2="561"/>
+      <line x1="150" y1="600" x2="150" y2="522"/>
+      <line x1="150" y1="600" x2="230" y2="561"/>
+      <line x1="150" y1="600" x2="230" y2="639"/>
+    </g>
+    <!-- eyelets, one per panel -->
+    <g stroke-width="1">
+      <circle cx="200.6" cy="600" r="4"/>
+      <circle cx="175.3" cy="637.2" r="4"/>
+      <circle cx="124.7" cy="637.2" r="4"/>
+      <circle cx="99.4" cy="600" r="4"/>
+      <circle cx="124.7" cy="562.8" r="4"/>
+      <circle cx="175.3" cy="562.8" r="4"/>
+    </g>
+    <!-- button -->
+    <circle cx="150" cy="600" r="7" fill="#f7f7f7"/>
+    <text x="150" y="744" text-anchor="middle" font-size="12" font-weight="bold" fill="#222222" stroke="none">TOP VIEW</text>
+    <text x="150" y="758" text-anchor="middle" font-size="8.5" fill="#777777" stroke="none">(not to scale &#183; 6 panels, 6 eyelets, covered button)</text>
+  </g>
+
+  <!-- ======================= ARTWORK PLACEMENT ZONES ======================= -->
+  <g id="ARTWORK-ZONES" stroke="#e5007d" fill="none" stroke-width="1.25" stroke-dasharray="5 3">
+    <!-- front logo zone: 2.75 x 2.25 in actual -->
+    <rect x="165.5" y="243" width="99" height="81"/>
+    <g fill="#e5007d" stroke="none" font-size="8" text-anchor="middle">
+      <text x="215" y="278">FRONT LOGO</text>
+      <text x="215" y="288">max 2.75 &#215; 2.25 in</text>
+      <text x="215" y="298">(7.0 &#215; 5.7 cm)</text>
+    </g>
+    <!-- side mark zone: 1.5 x 1.0 in actual -->
+    <rect x="545" y="287" width="54" height="36"/>
+    <g fill="#e5007d" stroke="none" font-size="8" text-anchor="middle">
+      <text x="572" y="302">SIDE MARK</text>
+      <text x="572" y="312">max 1.5 &#215; 1.0 in</text>
+    </g>
+    <!-- back logo zone: 2.25 x 1.0 in actual -->
+    <rect x="964.5" y="297" width="81" height="36"/>
+    <g fill="#e5007d" stroke="none" font-size="8" text-anchor="middle">
+      <text x="1005" y="312">BACK LOGO</text>
+      <text x="1005" y="322">max 2.25 &#215; 1.0 in</text>
+    </g>
+  </g>
+
+  <!-- ======================= ARTWORK (place final logos here) ======================= -->
+  <g id="ARTWORK">
+    <!-- Intentionally empty. Paste/place final vector artwork in this layer,
+         sized to fit inside the magenta zones above. -->
+    <rect x="0" y="0" width="1" height="1" fill="none" stroke="none"/>
+  </g>
+
+  <!-- ======================= DECORATION SPECS ======================= -->
+  <g id="DECORATION-SPECS" fill="#222222">
+    <text x="292" y="496" font-size="12" font-weight="bold">DECORATION / EMBROIDERY</text>
+    <g font-size="9">
+      <text x="292" y="516" font-weight="bold">FRONT &#8212; max 2.75 &#215; 2.25 in (7.0 &#215; 5.7 cm)</text>
+      <text x="302" y="528" fill="#555555">Centered on CF seam &#183; bottom edge 1.0 in above sweatband seam &#183; 3D puff or flat embroidery</text>
+      <text x="292" y="548" font-weight="bold">LEFT SIDE &#8212; max 1.5 &#215; 1.0 in (3.8 &#215; 2.5 cm)</text>
+      <text x="302" y="560" fill="#555555">Wearer's-left panel &#183; 1.25 in above bottom edge &#183; flat embroidery</text>
+      <text x="292" y="580" font-weight="bold">BACK &#8212; max 2.25 &#215; 1.0 in (5.7 &#215; 2.5 cm)</text>
+      <text x="302" y="592" fill="#555555">Centered on CB seam &#183; 0.75 in above bottom edge &#183; flat embroidery</text>
+      <text x="292" y="612" font-weight="bold">UNDERBRIM (optional) &#8212; max 3.0 &#215; 1.5 in (7.6 &#215; 3.8 cm)</text>
+      <text x="302" y="624" fill="#555555">Centered &#183; 1.0 in from visor tip &#183; flat embroidery</text>
+      <text x="292" y="644" fill="#555555">Thread: polyester (Madeira Polyneon / Isacord equivalent) &#183; colors per colorway block below.</text>
+      <text x="292" y="656" fill="#e5007d">Magenta dashed boxes on views = MAXIMUM artwork zones. Supply final art as vector, on layer "ARTWORK".</text>
+    </g>
+    <!-- colorway block -->
+    <text x="292" y="686" font-size="12" font-weight="bold">COLORWAY</text>
+    <g stroke="#333333" fill="#ffffff" stroke-width="1">
+      <rect x="292" y="696" width="22" height="22"/>
+      <rect x="292" y="726" width="22" height="22"/>
+      <rect x="470" y="696" width="22" height="22"/>
+      <rect x="470" y="726" width="22" height="22"/>
+    </g>
+    <g font-size="9">
+      <text x="322" y="710">Crown / visor:</text>
+      <text x="322" y="721" fill="#555555">PANTONE _________</text>
+      <text x="322" y="740">Underbrim:</text>
+      <text x="322" y="751" fill="#555555">PANTONE _________</text>
+      <text x="500" y="710">Front logo:</text>
+      <text x="500" y="721" fill="#555555">PANTONE _________</text>
+      <text x="500" y="740">Stitching / eyelets:</text>
+      <text x="500" y="751" fill="#555555">MATCH CROWN or PANTONE _________</text>
+    </g>
+  </g>
+
+  <!-- ======================= SIZE CHART ======================= -->
+  <g id="SIZE-CHART" fill="#222222">
+    <text x="700" y="496" font-size="12" font-weight="bold">FITTED SIZE RUN</text>
+    <g font-size="9" font-weight="bold">
+      <text x="700" y="514">Size</text>
+      <text x="760" y="514">Circumference</text>
+      <text x="860" y="514">cm</text>
+    </g>
+    <line x1="700" y1="519" x2="900" y2="519" stroke="#999999" stroke-width="0.75"/>
+    <g font-size="9">
+      <text x="700" y="533">6 7/8</text><text x="760" y="533">21 5/8 in</text><text x="860" y="533">54.9</text>
+      <text x="700" y="547">7</text><text x="760" y="547">22 in</text><text x="860" y="547">55.9</text>
+      <text x="700" y="561">7 1/8</text><text x="760" y="561">22 3/8 in</text><text x="860" y="561">56.8</text>
+      <text x="700" y="575">7 1/4</text><text x="760" y="575">22 3/4 in</text><text x="860" y="575">57.8</text>
+      <text x="700" y="589">7 3/8</text><text x="760" y="589">23 1/8 in</text><text x="860" y="589">58.7</text>
+      <text x="700" y="603">7 1/2</text><text x="760" y="603">23 1/2 in</text><text x="860" y="603">59.7</text>
+      <text x="700" y="617">7 5/8</text><text x="760" y="617">23 7/8 in</text><text x="860" y="617">60.6</text>
+      <text x="700" y="631">7 3/4</text><text x="760" y="631">24 1/4 in</text><text x="860" y="631">61.6</text>
+      <text x="700" y="645">7 7/8</text><text x="760" y="645">24 5/8 in</text><text x="860" y="645">62.5</text>
+      <text x="700" y="659">8</text><text x="760" y="659">25 in</text><text x="860" y="659">63.5</text>
+    </g>
+    <text x="700" y="681" font-size="8.5" fill="#777777">Sample size 7 3/8 &#183; circumference measured at</text>
+    <text x="700" y="692" font-size="8.5" fill="#777777">inner sweatband &#183; tolerance &#177;1/8 in (0.3 cm)</text>
+  </g>
+
+  <!-- ======================= CONSTRUCTION & MATERIALS ======================= -->
+  <g id="CONSTRUCTION" fill="#222222">
+    <text x="930" y="496" font-size="12" font-weight="bold">CONSTRUCTION &amp; MATERIALS</text>
+    <g font-size="9" fill="#333333">
+      <text x="930" y="516">&#8226; Crown: 6-panel, structured; front 2 panels fused with buckram</text>
+      <text x="930" y="532">&#8226; Shell fabric: 100% polyester twill (or wool/acrylic blend &#8212; per PO)</text>
+      <text x="930" y="548">&#8226; Visor: flat, squared edge; 2.8 mm board; clean top (no stitch rows)</text>
+      <text x="930" y="564">&#8226; Underbrim: matching or contrast per colorway block</text>
+      <text x="930" y="580">&#8226; Eyelets: 6 total (1 per panel), embroidered, thread to match crown</text>
+      <text x="930" y="596">&#8226; Button: fabric-covered, matches crown</text>
+      <text x="930" y="612">&#8226; Sweatband: woven polyester, 1 3/8 in (3.5 cm), moisture-wicking</text>
+      <text x="930" y="628">&#8226; Interior: black seam taping; woven brand label at CB seam</text>
+      <text x="930" y="644">&#8226; Fitted &#8212; closed back, no closure hardware</text>
+      <text x="930" y="660">&#8226; Stitching: 8&#8211;9 SPI; thread matches panel color unless noted</text>
+      <text x="930" y="676">&#8226; Size sticker on visor top; hang tag per brand guide</text>
+    </g>
+    <text x="930" y="706" font-size="8.5" fill="#777777">Supplier to confirm fabric, board and thread submissions</text>
+    <text x="930" y="717" font-size="8.5" fill="#777777">against this sheet before bulk. Pre-production sample</text>
+    <text x="930" y="728" font-size="8.5" fill="#777777">required in sample size 7 3/8, all colorways.</text>
+  </g>
+
+</svg>
